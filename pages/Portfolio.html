@@ -3,14 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Aaditya Kshetri — research projects and latest updates from LinkedIn."
+    />
     <link rel="icon" href="../assets/favicon.ico" type="image/x-icon" />
     <link
       href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="Portfolio.css" />
     <link rel="stylesheet" href="../styles.css" />
-    <title>Aaditya's Portfolio</title>
+    <link rel="stylesheet" href="Portfolio.css" />
+    <title>Portfolio | Aaditya Kshetri</title>
   </head>
   <body>
     <nav>
@@ -25,7 +29,7 @@
           <li><a href="./About.html">About</a></li>
           <li>
             <a
-              href="./assets/cv/Aaditya Kshetri.pdf"
+              href="../assets/cv/Aaditya Kshetri.pdf"
               download="Aaditya Kshetri"
               target="_blank"
               rel="noreferrer"
@@ -33,74 +37,40 @@
               Résumé
             </a>
           </li>
-          <li><a href="#">Portfolio</a></li>
+          <li><a href="#" class="active">Portfolio</a></li>
           <li><a href="./Publication.html">Publications</a></li>
           <li><a href="./Contact.html">Contact</a></li>
-          
         </ul>
       </div>
     </nav>
 
-    <div class="container">
-      <div
-        class="box box-1"
-        style="--img: url(../assets/images/1.jpg)"
-        data-text="That's me"
-      ></div>
-      <div
-        class="box box-2"
-        style="--img: url(../assets/images/7.jpg)"
-        data-text="That's me again"
-      ></div>
-      <div
-        class="box box-3"
-        style="--img: url(../assets/images/3.jpg)"
-        data-text="Uff! you can recognize, right?"
-      ></div>
-      <div
-        class="box box-4"
-        style="--img: url(../assets/images/4.jpg)"
-        data-text="Hum hai"
-      ></div>
-      <div
-        class="box box-5"
-        style="--img: url(../assets/images/5.jpg)"
-        data-text="Ye bhi, hum hai"
-      ></div>
-    </div>
+    <main class="portfolio-page">
+      <header class="page-head">
+        <p class="eyebrow">PORTFOLIO</p>
+        <h1>Work &amp; updates</h1>
+        <p class="lead">
+          A look at my research, community work and the projects I've been part
+          of — with my latest posts pulled straight from LinkedIn.
+        </p>
+      </header>
 
-    <div class="small-container">
-      <div class="imgContainer">
-        <img class="smallImg" src="../assets/Images/7.jpg" alt="" />
-      </div>
+      <!-- LinkedIn feed -->
+      <section class="block">
+        <div class="block-head">
+          <h2><i class="ri-linkedin-box-fill"></i> Latest on LinkedIn</h2>
+          <a
+            class="li-link"
+            href="https://www.linkedin.com/in/aaditya-kshetri-14261922b/recent-activity/all/"
+            target="_blank"
+            rel="noopener"
+            >See all posts <i class="ri-arrow-right-up-line"></i
+          ></a>
+        </div>
+        <div id="linkedin-feed" class="li-feed"></div>
+      </section>
+    </main>
 
-      <div class="imgContainer">
-        <img class="smallImg" src="../assets/Images/1.jpg" alt="" />
-      </div>
-
-      <div class="imgContainer">
-        <img class="smallImg" src="../assets/Images/3.jpg" alt="" />
-      </div>
-
-      <div class="imgContainer">
-        <img class="smallImg" src="../assets/Images/4.jpg" alt="" />
-      </div>
-
-      <div class="imgContainer">
-        <img class="smallImg" src="../assets/Images/5.jpg" alt="" />
-      </div>
-
-      <div class="imgContainer">
-        <img class="smallImg" src="../assets/Images/2.jpg" alt="" />
-      </div>
-
-      <div class="imgContainer">
-        <img class="smallImg" src="../assets/Images/6.jpg" alt="" />
-      </div>
-
-      <div class="imgContainer">
-        <img class="smallImg" src="../assets/Images/8.jpg" alt="" />
-      </div>
-    </div>
+    <script src="./linkedin-config.js"></script>
+    <script src="./linkedin-feed.js"></script>
   </body>
 </html>

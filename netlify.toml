@@ -1,0 +1,23 @@
+# Netlify config — static site, no build step.
+[build]
+  publish = "."
+  command = ""
+
+# Redirect www to the main domain
+[[redirects]]
+  from = "https://www.aadityakshetri.com.np/*"
+  to = "https://aadityakshetri.com.np/:splat"
+  status = 301
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

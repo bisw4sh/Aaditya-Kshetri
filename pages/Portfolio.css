@@ -1,124 +1,147 @@
-@import url("https://fonts.googleapis.com/css2?family=Figtree&display=swap");
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: "Figtree", sans-serif;
-}
-
 body {
-  display: grid;
-  place-content: center;
-  min-height: 100vh;
   background-color: #f2e5ff;
 }
 
-.container {
-  position: relative;
+.portfolio-page {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 8rem 1rem 4rem;
+}
+
+.page-head {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto 3rem;
+}
+
+.eyebrow {
+  letter-spacing: 3px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+.page-head h1 {
+  font-size: 2.25rem;
+  line-height: 1.2;
+  color: var(--text-dark);
+  margin-bottom: 0.75rem;
+}
+
+.lead {
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+.block {
+  margin-bottom: 4rem;
+}
+
+.block-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--extra-light);
+  padding-bottom: 0.75rem;
+}
+
+.block-head h2 {
+  font-size: 1.35rem;
+  color: var(--text-dark);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.block-head h2 i {
+  color: var(--primary-color);
+}
+
+.li-link {
+  color: var(--primary-color);
+  font-weight: 600;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.li-link:hover {
+  color: var(--secondary-color);
+}
+
+/* ---------- LinkedIn feed ---------- */
+.li-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
-  gap: 1em;
-  width: 800px;
-  height: 500px;
-  transition: all 400ms;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+  align-items: start;
 }
 
-.container:hover .box {
-  filter: grayscale(100%) opacity(24%);
+.li-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(58, 15, 98, 0.08);
 }
 
-.box {
-  position: relative;
-  background: var(--img) center center;
-  background-size: cover;
-  transition: all 400ms;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.container .box:hover {
-  filter: grayscale(0%) opacity(100%);
-}
-
-.container:has(.box-1:hover) {
-  grid-template-columns: 3fr 1fr 1fr 1fr 1fr;
-}
-
-.container:has(.box-2:hover) {
-  grid-template-columns: 1fr 3fr 1fr 1fr 1fr;
-}
-
-.container:has(.box-3:hover) {
-  grid-template-columns: 1fr 1fr 3fr 1fr 1fr;
-}
-
-.container:has(.box-4:hover) {
-  grid-template-columns: 1fr 1fr 1fr 3fr 1fr;
-}
-
-.container:has(.box-5:hover) {
-  grid-template-columns: 1fr 1fr 1fr 1fr 3fr;
-}
-
-.box:nth-child(odd) {
-  transform: translateY(-16px);
-}
-
-.box:nth-child(even) {
-  transform: translateY(16px);
-}
-
-.box::after {
-  content: attr(data-text);
-  position: absolute;
-  bottom: 20px;
-  background: #000;
-  color: #fff;
-  padding: 10px 10px 10px 14px;
-  letter-spacing: 4px;
-  transform: translateY(60px);
-  opacity: 0;
-  transition: all 400ms;
-}
-
-.box:hover::after {
-  transform: translateY(0);
-  opacity: 1;
-  transition-delay: 400ms;
-}
-
-.box,
-image {
-  border-radius: 5px;
-}
-
-/* hide on bigger container which is for small */
-@media screen and (min-width: 800px) {
-.small-container{
-  display: none;
-}
-}
-@media screen and (max-width: 800px) {
-.container{
-  display: none;
-}
-
-.small-container{
-  margin-top: 4rem;
-  margin-bottom: 1rem;
-  padding: 1rem;
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
-  flex-direction: column;
-  gap: 2rem;
-}
-
-.smallImg{
+.li-card iframe {
   width: 100%;
-  border-radius: 10px;
-}
+  height: 560px;
+  border: 0;
+  display: block;
 }
 
+.li-empty {
+  background: #fff;
+  border-radius: 16px;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(58, 15, 98, 0.08);
+}
+
+.li-empty > i {
+  font-size: 3rem;
+  color: #0a66c2;
+}
+
+.li-empty h3 {
+  margin: 0.5rem 0;
+  color: var(--text-dark);
+}
+
+.li-empty p {
+  color: #4b5563;
+  margin-bottom: 1.5rem;
+}
+
+.li-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--primary-color);
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.li-btn:hover {
+  background: var(--primary-color-dark);
+}
+
+@media screen and (max-width: 800px) {
+  .portfolio-page {
+    padding-top: 7rem;
+  }
+
+  .page-head h1 {
+    font-size: 1.75rem;
+  }
+
+  .li-grid {
+    grid-template-columns: 1fr;
+  }
+}

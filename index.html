@@ -4,24 +4,37 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Aaditya Kshetri — Development Studies graduate working in research management, data analysis and project coordination in Nepal."
+    />
+    <meta property="og:title" content="Aaditya Kshetri" />
+    <meta
+      property="og:description"
+      content="Research, data analysis and project coordination for development and sustainability."
+    />
+    <meta property="og:image" content="https://aadityakshetri.com.np/assets/aadi.png" />
+    <meta property="og:url" content="https://aadityakshetri.com.np/" />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://aadityakshetri.com.np/" />
     <link rel="icon" href="./assets/favicon.ico" type="image/x-icon" />
     <link
       href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
-    <title>Aaditya Kshetri</title>
+    <title>Aaditya Kshetri | Research &amp; Development Professional</title>
   </head>
   <body>
     <nav>
       <div class="nav__content">
-        <div class="logo"><a href="#">Aaditya</a></div>
+        <div class="logo"><a href="./index.html">Aaditya</a></div>
         <label for="check" class="checkbox">
           <i class="ri-menu-line"></i>
         </label>
         <input type="checkbox" name="check" id="check" />
         <ul>
-          <li><a href="#">Home</a></li>
+          <li><a href="#" class="active">Home</a></li>
           <li><a href="./pages/About.html">About</a></li>
           <li>
             <a
@@ -42,31 +55,64 @@
     <section class="section">
       <div class="section__container">
         <div class="content">
-          <p class="subtitle">HELLO</p>
+          <p class="subtitle">HELLO, I'M</p>
           <h1 class="title">
-            I'm <span>Aaditya<br />a</span> Social Engineer
+            <span>Aaditya Kshetri</span><br />
+            Research &amp; Development Professional
           </h1>
           <p class="description">
-            I am a Social Engineer studying the national and
-            international trend on Development and Sustainability.
-            I have graduated the Bachelor of Development Studies
-            specializing on Research Management, Data analysis and
-            Project coordination. Check out my portfolio for my 
-            Individual researches so far. 
+            Bachelor of Development Studies graduate from Pokhara University,
+            specializing in research management, data analysis and project
+            coordination. I study national and international trends in
+            development and sustainability, and turn field research into
+            evidence that helps programs work better for communities.
           </p>
+
+          <ul class="skills">
+            <li><i class="ri-search-eye-line"></i> Research Management</li>
+            <li><i class="ri-bar-chart-2-line"></i> Data Analysis (SPSS)</li>
+            <li><i class="ri-team-line"></i> Project Coordination</li>
+          </ul>
+
           <div class="action__btns">
-            <button class="hire__me">
-              <a href="./pages/Contact.html">Hire Me</a>
-            </button>
-            <button class="portfolio">
-              <a href="./pages/Portfolio.html">Portfolio</a>
-            </button>
+            <a class="btn btn--primary" href="./pages/Contact.html">
+              Get in touch
+            </a>
+            <a class="btn btn--outline" href="./pages/Portfolio.html">
+              View portfolio
+            </a>
+          </div>
+
+          <div class="socials">
+            <a
+              href="https://www.linkedin.com/in/aaditya-kshetri-14261922b/"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+              ><i class="ri-linkedin-box-fill"></i
+            ></a>
+            <a
+              href="https://www.instagram.com/aaditya_ksh/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram"
+              ><i class="ri-instagram-line"></i
+            ></a>
+            <a href="./pages/Contact.html" aria-label="Email"
+              ><i class="ri-mail-line"></i
+            ></a>
           </div>
         </div>
         <div class="image">
-          <img src="assets/aadi.png" alt="profile" />
+          <img src="assets/aadi.png" alt="Portrait of Aaditya Kshetri" />
         </div>
       </div>
     </section>
+    <footer class="footer">
+      <p>&copy; <span id="year">2026</span> Aaditya Kshetri · Pokhara, Nepal</p>
+    </footer>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
   </body>
 </html>
